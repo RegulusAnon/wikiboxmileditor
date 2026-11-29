@@ -9,7 +9,8 @@ Outros idiomas: [English](../) · [Русский](../ru/) · [Français](../fr/
 - `index.html` — o aplicativo em português
 - `../flags/` — pacotes de bandeiras (JSON), compartilhados por todas as versões
 
-É um site estático: não precisa de servidor nem de build. Abrir o `index.html` direto do disco (file://) não carrega as bandeiras; sirva a pasta por um servidor (por exemplo, `python3 -m http.server`).
+É um site estático: não precisa de servidor nem de build. Abrir o `index.html` direto do disco (file://) não carrega as bandeiras; 
+Para isto, envie a pasta por um servidor (por exemplo, `python3 -m http.server`).
 
 A exportação em wikitexto gera o código da predefinição `{{Infobox military conflict}}` da Wikipédia em inglês.
 
