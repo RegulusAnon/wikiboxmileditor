@@ -1,18 +1,17 @@
-# Wikibox
+# Wikibox — military conflict infobox editor
 
-Editor de infobox de conflitos no estilo da Wikipédia (até 4 beligerantes), com exportação em PNG e wikitexto.
-Military conflict infobox editor in Wikipedia style (up to 4 belligerents), with PNG and wikitext export.
+A Wikipedia-style military conflict infobox editor (up to 4 belligerents), with box-only PNG export and wikitext export.
 
-- `index.html` — versão em português
-- `en/index.html` — English version
-- `flags/` — pacotes de bandeiras / flag packs (JSON)
+Live: https://regulusanon.github.io/wikiboxmileditor/
 
-É um site estático: não precisa de servidor nem de build. Basta hospedar a pasta (GitHub Pages, Netlify, Cloudflare Pages…).
-Abrir o `index.html` direto do computador (file://) não carrega as bandeiras; use um servidor, por exemplo `python3 -m http.server`.
+- `index.html` — the app
+- `flags/` — flag packs (JSON)
 
-## Créditos das bandeiras / Flag credits
+It is a static site: no server or build step. Opening `index.html` straight from disk (file://) will not load the flags; serve the folder instead (e.g. `python3 -m http.server`).
 
-- Países e outras (`flags/twemoji.json`): Twemoji © Twitter, Inc. e colaboradores, licença CC BY 4.0.
-- Históricas, Segunda Guerra, Organizações, Não reconhecidas, Strangereal (`historical`, `ww2`, `orgs`, `stateless`, `strangereal`): Wikimedia Commons — cada arquivo tem sua própria licença; confira a página do arquivo. As bandeiras da ONU e a olímpica têm restrições de uso.
-- Ace Combat (parte de `strangereal.json`): Ace Combat Wiki (wiki.gg); arte de jogo da Bandai Namco.
-- TNO (`flags/tno.json`): The New Order Wiki (wiki.gg) e Wikimedia Commons; arte dos criadores do mod The New Order: Last Days of Europe.
+## Flag credits
+
+- Countries and other flags (`flags/twemoji.json`): Twemoji © Twitter, Inc. and contributors, CC BY 4.0.
+- Historical, World War II, organizations, unrecognized/stateless, Strangereal (`historical`, `ww2`, `orgs`, `stateless`, `strangereal`): Wikimedia Commons — each file has its own license; check its file page. UN and Olympic flags carry usage restrictions.
+- Ace Combat (part of `strangereal.json`): Ace Combat Wiki (wiki.gg); game artwork by Bandai Namco.
+- TNO (`flags/tno.json`): The New Order Wiki (wiki.gg) and Wikimedia Commons; artwork by the creators of the mod The New Order: Last Days of Europe.
