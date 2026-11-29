@@ -19,3 +19,5 @@ A exportação em wikitexto gera o código da predefinição `{{Infobox military
 - Históricas, Segunda Guerra Mundial, organizações, nações não reconhecidas e sem Estado, Strangereal (`historical`, `ww2`, `orgs`, `stateless`, `strangereal`): Wikimedia Commons — cada arquivo tem sua própria licença; confira a página do arquivo. As bandeiras da ONU e a olímpica têm restrições de uso.
 - Ace Combat (parte de `strangereal.json`): Ace Combat Wiki (wiki.gg); arte de jogo da Bandai Namco.
 - TNO (`flags/tno.json`): The New Order Wiki (wiki.gg) e Wikimedia Commons; arte dos criadores do mod The New Order: Last Days of Europe.
+
+Powered by @ Pantheon Team
