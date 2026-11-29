@@ -15,3 +15,5 @@ It is a static site: no server or build step. Opening `index.html` straight from
 - Historical, World War II, organizations, unrecognized/stateless, Strangereal (`historical`, `ww2`, `orgs`, `stateless`, `strangereal`): Wikimedia Commons — each file has its own license; check its file page. UN and Olympic flags carry usage restrictions.
 - Ace Combat (part of `strangereal.json`): Ace Combat Wiki (wiki.gg); game artwork by Bandai Namco.
 - TNO (`flags/tno.json`): The New Order Wiki (wiki.gg) and Wikimedia Commons; artwork by the creators of the mod The New Order: Last Days of Europe.
+
+Powered by @RegulusAnon
